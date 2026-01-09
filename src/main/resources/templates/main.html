@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email</title>
+</head>
+<body>
+    <div align="center">
+        <h1>You Can Send Message Here</h1>
+        <form action="/email-send">
+        To: <input type="text" name="to">
+        <br><br>
+        Subject: <input type="text" name="subject">
+        <br><br>
+        Message: <textarea name="message" rows="5" cols="30"></textarea>
+        <br>    
+        <button>Send</button>
+        </form>
+    </div>
+
+    <script th:if="${message}">
+        alert("[[${message}]]")
+    </script>
+
+</body>
+</html>
